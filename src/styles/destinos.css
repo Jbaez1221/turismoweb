@@ -1,0 +1,121 @@
+.destinos {
+  background: #f9fafb;
+}
+
+.destinos .container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.destinos h2 {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+/* 🔍 Buscador */
+.buscador {
+  margin: 0 auto 1rem;
+}
+
+.buscador input {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+.buscador input:focus { border-color: #fbbf24; }
+
+/* 🏷️ Etiquetas */
+.etiquetas {
+  margin: 1rem 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.tag {
+  border: 1px solid #cbd5e1;
+  background: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.tag:hover { background: #f1f5f9; }
+
+.tag-activa {
+  background: #fbbf24;
+  border-color: #fbbf24;
+  color: #1e293b;
+  font-weight: bold;
+}
+
+/* 🗺️ Grilla de destinos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding-bottom: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 1rem 0 0.5rem;
+}
+
+.card p {
+  padding: 0 1rem;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.etiquetas-card {
+  margin-top: 0.5rem;
+}
+.mini-tag {
+  display: inline-block;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  margin-right: 0.3rem;
+}
+
+.no-resultados {
+  text-align: center;
+  color: #64748b;
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  .buscador input { max-width: 100%; }
+  .etiquetas { justify-content: flex-start; }
+  .grid { grid-template-columns: 1fr; }
+  .card img { height: 200px; }
+}

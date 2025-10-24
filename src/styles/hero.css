@@ -1,0 +1,64 @@
+.hero {
+  position: relative;
+  background-image: url("https://bushop.com/peru/wp-content/uploads/sites/10/machu-picchu-peru-banner-3-1.png");
+  background-size: cover;
+  background-position: center;
+  height: 75vh;
+  color: white;
+  padding: 0;
+  transition: filter 0.4s ease;
+}
+
+
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  text-align: center;
+  padding: 2rem;
+  max-width: 700px;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn-explorar {
+  background-color: #fbbf24;
+  color: #1e293b;
+  border: none;
+  font-weight: bold;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-explorar:hover {
+  background-color: #facc15;
+}
+
+/* 📱 HERO RESPONSIVO */
+@media (max-width: 768px) {
+  .hero-content h2 { font-size: 2rem; }
+  .hero-content p { font-size: 1rem; }
+  .hero-content { padding: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+  .hero-content h2 { font-size: 1.6rem; }
+  .hero-content p { font-size: 0.9rem; }
+  .btn-explorar { width: 100%; }
+}

@@ -1,0 +1,42 @@
+.post-detail .container {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+.volver {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #f59e0b;
+  text-decoration: none;
+}
+
+.volver:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  color: #64748b;
+  margin-bottom: 1.5rem;
+}
+
+.imagen {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.contenido {
+  color: #334155;
+  line-height: 1.7;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 3rem;
+}

@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Espaciado base */
+section {
+  padding: 4rem 1rem;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  body { font-size: 15px; }
+  h1, h2, h3 { line-height: 1.2; }
+  section { padding: 2.5rem 1rem; }
+}
+
+/* ⬆️ Botón scroll to top */
+.scroll-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background-color: #fbbf24;
+  color: #1e293b;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  z-index: 999;
+}
+
+.scroll-top:hover {
+  background-color: #facc15;
+}

@@ -1,0 +1,35 @@
+.reservas {
+  background: var(--card-bg);
+  text-align: center;
+}
+
+.reservas .container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+input {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+.btn-reservar-form {
+  background: var(--primary-color);
+  color: #1e293b;
+  font-weight: 700;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-reservar-form:hover {
+  background: #facc15;
+}

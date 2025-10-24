@@ -1,0 +1,52 @@
+.mapa .container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.map {
+  height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔘 Lista de destinos arriba del mapa */
+.destinos-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  margin: 1rem 0 1.5rem;
+}
+
+.btn-destino {
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #1e293b;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-destino:hover {
+  background: #fbbf24;
+  color: #1e293b;
+  border-color: #fbbf24;
+}
+
+.btn-destino.active {
+  background: #fbbf24;
+  border-color: #fbbf24;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  .map { height: 400px; }
+  .btn-destino { font-size: 0.85rem; }
+}

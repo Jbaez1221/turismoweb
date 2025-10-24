@@ -1,0 +1,121 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  border-bottom: 1px solid #eee;
+  z-index: 1000;
+  padding: 1rem 0;
+}
+
+[data-theme="dark"] .header {
+  background-color: rgba(15, 23, 42, 0.9);
+  border-bottom: 1px solid #1e293b;
+  color: #eee;
+}
+
+
+.header .container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav a {
+  margin-left: 1.5rem;
+  color: #334155;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: #000;
+}
+
+.btn-reservar {
+  background-color: #fbbf24;
+  border: none;
+  color: #1e293b;
+  font-weight: bold;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-reservar:hover {
+  background-color: #facc15;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* 📱 HEADER RESPONSIVO */
+@media (max-width: 768px) {
+  .header .container {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    line-height: 1;
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .nav a {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+    margin: 0;
+  }
+}
+
+/* 💡 Estilo dinámico del header */
+.header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+.btn-theme {
+  background: transparent;
+  border: none;
+  margin-right: 0.5rem;
+  color: var(--secondary-color);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.btn-theme:hover {
+  color: var(--primary-color);
+}
